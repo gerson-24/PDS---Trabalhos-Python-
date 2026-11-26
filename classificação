@@ -1,0 +1,14 @@
+media=int 
+classificação=int
+soma=int
+media=0
+soma=0 + i 
+for i in range(1,9):
+     classificação = int(input(f"introduza o {i}º numero:  " ))
+     soma = soma + i
+media = soma /i 
+print  ("media:",media)
+if media>=10:
+     print("media positiva")
+else:
+     print("media negativa")

@@ -1,0 +1,9 @@
+#Ciclo while
+import os 
+os.system("cls") #limpar o ecrã 
+
+#ler numero inteiro e imprimir todos os numeros 
+#ser introduzido o numero 0, o programa termina 
+n = int(input("introduza um numero (0 para terminar) :"))
+while (n!= 0):
+    n = int(input("introduza um numero (0 para terminar) :"))

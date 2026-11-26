@@ -1,0 +1,13 @@
+def Desconto (preco, desconto):
+     valorfinal = (preco * desconto)/100
+
+     return valorfinal
+
+
+preco = int(input("Introduza opreco: "))
+
+desconto = int(input("Introduza valor do desconto: "))
+valordesconto = Desconto(preco, desconto)
+
+print(f"o desconto é: {valordesconto}")
+print("preço final é", preco-valordesconto)

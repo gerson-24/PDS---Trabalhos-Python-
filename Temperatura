@@ -1,0 +1,10 @@
+temperatura = int(input("introduza a temperatura"))
+media = int(input("introduza a media")) 
+
+temperatura = 0 
+for i in range(1,8):
+       temperatura = int(input(f"introduza o {i}º numero:  " ))
+       temperatura = temperatura + i
+
+media= temperatura/i
+print ("média:",media) 

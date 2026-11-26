@@ -1,0 +1,13 @@
+def Calcular (n1,n2):
+     soma = (n1+n2)
+     produto= (n1+n2)
+    
+     return soma, produto
+
+num1 = int(input("Introduza a soma número: "))
+num2 = int(input("Introduza o produto número: "))
+
+produto,soma = Calcular(num1,num2)
+
+print (f"o valor do produto é: {produto}")
+print(f"a soma é: {soma}")

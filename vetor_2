@@ -1,0 +1,17 @@
+classificação = []
+classificação1 = int(input("introduza o numero"))
+classificação2 = int(input("introduza o numero"))
+
+if classificação1 > classificação2:
+    print(f"o maior numero é:{classificação1}")
+else:
+    print(f"o maior numero é: {classificação2}")
+
+for i in range (1,5):
+    numero= int(input(f"introduza o {i + 1}.º numero"))
+    classificação.append (numero)
+
+print("valores guardados no vetor:")
+
+for numero in classificação:
+    print(classificação) 

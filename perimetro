@@ -1,0 +1,12 @@
+def Calcular (comprimento,largura):
+     area = (comprimento * largura)
+     perimetro =  2* (comprimento + largura)
+     return area,perimetro
+
+
+largura = int(input("introduza o vaor da largura"))
+comprimento = int(input("Introduza do comprimento: "))
+area,perimetro = Calcular(comprimento, largura)
+
+print(f"a área é: {area}")
+print(f"o perimetro é: {perimetro}")

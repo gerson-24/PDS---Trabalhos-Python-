@@ -1,0 +1,18 @@
+def maior_menor(a, b):
+    if a > b:
+        maior = a
+        menor = b
+    else:
+        maior = b
+        menor = a
+
+    return maior, menor
+
+
+num1 = int(input("Introduza o primeiro número: "))
+num2 = int(input("Introduza o segundo número: "))
+
+resultado_maior, resultado_menor = maior_menor(num1, num2)
+
+print(f"O maior número é: {resultado_maior}")
+print(f"O menor número é: {resultado_menor}")
