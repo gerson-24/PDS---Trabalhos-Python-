@@ -1,3 +1,4 @@
+import os 
 nome = input("Introduza o seu nome: ")
 numero = input("Introduza o seu número de aluno: ")
 
