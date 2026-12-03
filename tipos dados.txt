@@ -1,0 +1,51 @@
+import msvcrt
+import os
+os.system("cls")
+
+#leitura e conversão de dados
+nome = input("nome do aluno: ")
+numero = int(input("numero do aluno: "))
+idade = int(input("idade do aluno: "))
+turma = input("turma do aluno: ")
+altura = float(input("altura do aluno: "))
+peso = float(input("peso do aluno: "))
+inscrito = bool(input("Aluno inscrito (S/N): ")) == "S"
+classificacao = float(input("classificação do aluno: "))
+
+#identificação dos tipos de dados 
+print("\n------------TIPOS DE DADOS------------")
+
+print(f"Nome: {type(nome)}")
+print(f"Número: {type(numero)}")
+print(f"Idade: {type(idade)}")
+print(f"Turma: {type(turma)}")
+print(f"Altura: {type(altura)}")
+print(f"Peso: {type(peso)}")
+print(f"Inscrito: {type(inscrito)}")
+print(f"Classificação: {type(classificacao)}")
+
+print ("\n Prima qualquer tecla para terminar...")
+s = msvcrt.getch()
+
+# Apresentação dos dados utilizando f\-strings
+print("\n------------FICHA DO ALUNO------------")
+print(f"Nome: {nome}")
+print(f"Número: {numero}")
+print(f"Idade: {idade} anos")
+print(f"Turma: {turma}")
+print(f"Altura: {altura:.2f} m")
+print(f"Peso: {peso:.1f} kg")
+print(f"Inscrito: {inscrito}")
+print(f"Classificação: {classificacao:.2f} valores")
+
+print ("Concatenação de texto com conversão de dados")
+print("O" + nome + "tem" + str(idade) + "anos.")
+
+print("\nApresentação da mesma frase utilizando f-strings")
+print(f"O {nome} tem {idade} anos.")
+
+print("-_-_-_-_--_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-")
+
+
+print("\nPrima qualquer tecla para terminar...")
+s = msvcrt.getch()
